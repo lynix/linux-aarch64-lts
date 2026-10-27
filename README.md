@@ -2,6 +2,8 @@
 
 **aarch64 LTS Kernel package for [Arch Linux ARM](https://archlinuxarm.org)**
 
+⚠️ **PROJECT DISCONTINUED** due to lack of resources to continue providing aarch64 builds in time.
+
 ---
 
 ## Motivation
